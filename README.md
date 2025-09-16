@@ -1,0 +1,2 @@
+# task-1-Create-a-bar-chart-to-visualize-the-distribution-of-ages-or-genders
+TASK 01 is a data visualization assignment that involves creating a bar chart or histogram to represent the distribution of a categorical or continuous variable—such as age or gender.The total population is 1.40 billion, with a median age of 28. This task is ideal for practicing visual storytelling and demographic anallysis
